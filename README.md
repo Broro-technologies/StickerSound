@@ -83,21 +83,6 @@ De principio a fin: cómo instalar la app, vincular tu WhatsApp, crear el sticke
 
 Requisitos: **Android 10 o superior** (minSdk 29, targetSdk 35).
 
-## 🛠️ Compilar desde el código
-
-GitHub Actions (`.github/workflows/apk.yml`) compila y **firma** el APK en cada push a `main` y lo publica en **Releases** (`v<VERSION_NAME>`). En *Actions* queda además una copia por 3 días y los registros de cada compilación quedan en la rama `ci-salida`.
-
-**Firma estable** (para poder instalar una versión encima de otra): en *Settings › Secrets and variables › Actions* crea estos secretos.
-
-| Secreto | Valor |
-|---|---|
-| `STK_KS_B64` | `stickers.jks` en base64 (PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("stickers.jks")) \| Set-Clipboard`) |
-| `STK_KS_PASS` | contraseña del keystore |
-| `STK_KS_ALIAS` | (opcional) alias; por defecto `stickers` |
-
-Sin esos secretos el workflow firma con una llave temporal: el APK se instala, pero para actualizar hay que desinstalar la versión anterior. **El keystore no va al repositorio.**
-Para publicar una versión nueva, sube `VERSION_CODE` y `VERSION_NAME` en el workflow.
-
 En local:
 
 ```bash
