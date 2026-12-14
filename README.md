@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/banner.png" alt="StickerSound — Stickers con sonido para WhatsApp" width="100%">
+  <img src="docsReadme/media/banner.png" alt="StickerSound — Stickers con sonido para WhatsApp" width="100%">
 </p>
 
 <h1 align="center">StickerSound · Stickers con Sonido</h1>
@@ -40,11 +40,11 @@
 ## 🎥 Video tutorial (2 min)
 
 <p align="center">
-  <a href="docs/media/tutorial-completo.mp4">
-    <img src="docs/media/tutorial-completo.gif" alt="Video tutorial completo: instalar, vincular WhatsApp y crear un sticker con sonido" width="300">
+  <a href="docsReadme/media/tutorial-completo.mp4">
+    <img src="docsReadme/media/tutorial-completo.gif" alt="Video tutorial completo: instalar, vincular WhatsApp y crear un sticker con sonido" width="300">
   </a>
   <br>
-  <sub>Vista rápida acelerada. Toca la animación para ver el video completo con sonido (<code>docs/media/tutorial-completo.mp4</code>).</sub>
+  <sub>Vista rápida acelerada. Toca la animación para ver el video completo con sonido (<code>docsReadme/media/tutorial-completo.mp4</code>).</sub>
 </p>
 
 De principio a fin: cómo instalar la app, vincular tu WhatsApp, crear el sticker y enviarlo con sonido.
